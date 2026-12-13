@@ -1,0 +1,7 @@
+﻿factor,experiment,setting,val_accuracy,val_accuracy_delta_pp
+Epoch,SignMNIST_V1_2_Epoch100,epochs=100,0.825,4.374999999999996
+Optimizer,SignMNIST_V0_Baseline_Reproduction,optimizer=RMSprop,0.78125,0.0
+Learning Rate,SignMNIST_V0_Baseline_Reproduction,learning_rate=0.001,0.78125,0.0
+神經元數量,SignMNIST_V4_2_Dense1024,"dense_units=[1024, 128]",0.8130482456140351,3.1798245614035103
+網路深度,SignMNIST_V5_2_Depth4,"dense_units=[256, 256, 256, 128]",0.8155701754385964,3.4320175438596445
+Activation Function,SignMNIST_V6_3_GELU,activation=GELU,0.787390350877193,0.6140350877193002
