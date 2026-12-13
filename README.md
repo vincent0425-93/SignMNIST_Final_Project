@@ -6,7 +6,7 @@ The task is to determine whether two hand gesture images represent the same lett
 
 ## Project Resources
 
-- [Final Project Report](https://vincent0425-93.github.io/SignMNIST_Final_Project/)
+- [Final Project Report (HTML)](https://vincent0425-93.github.io/SignMNIST_Final_Project/)
 - [Dataset](./Dataset/)
 - [Reference Papers](./Reference%20Papers/)
 - [Presentation Slides](./Presentation%20Slides/)
